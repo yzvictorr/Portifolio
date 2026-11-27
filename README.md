@@ -19,7 +19,7 @@ Durante a realização do curso na Fatec, venho adquirindo conhecimentos relacio
 </p>
 
 <p align="justify" style="font-family:roboto;">
-Ao longo dos projetos desenvolvidos durante a graduação, tive contato com desenvolvimento de sistemas, bancos de dados, APIs, integração entre aplicações, desenvolvimento frontend, visualização de dados e manipulação de informações geográficas.
+Ao longo dos projetos desenvolvidos durante a graduação, tive contato com desenvolvimento de sistemas, bancos de dados, APIs, integração entre aplicações, desenvolvimento frontend, visualização de dados, manipulação de informações geográficas, testes automatizados e integração contínua.
 </p>
 
 <p align="justify" style="font-family:roboto;">
@@ -63,6 +63,10 @@ Tenho interesse principalmente em engenharia e análise de dados, modelagem e ad
       </li>
       <li>
         <code>Vue.js</code> no desenvolvimento de interfaces dinâmicas e interativas;
+      </li>
+      <li>
+        <code>Python</code> no desenvolvimento de APIs REST utilizando o framework
+        <code>Django</code>;
       </li>
     </ul>
   </li>
@@ -127,6 +131,26 @@ Tenho interesse principalmente em engenharia e análise de dados, modelagem e ad
   <br>
 
   <li>
+    Testes e Qualidade de Software:
+    <ul>
+      <li>
+        <code>pytest</code> para criação de testes unitários e de integração;
+      </li>
+      <li>
+        <code>GitHub Actions</code> para pipelines de integração contínua (CI);
+      </li>
+      <li>
+        <code>SonarQube</code> para análise de qualidade e cobertura do código;
+      </li>
+      <li>
+        <code>Docker</code> e <code>Docker Compose</code> para configuração do ambiente de desenvolvimento.
+      </li>
+    </ul>
+  </li>
+
+  <br>
+
+  <li>
     Metodologias Ágeis:
     <ul>
       <li>
@@ -172,7 +196,7 @@ Tenho interesse principalmente em engenharia e análise de dados, modelagem e ad
 
 <p align="justify" style="font-family:roboto;">
 <li>
-<a href="https://github.com/yzvictorr/Portfolio/blob/main/API_1.md">
+<a href="API_1.md">
 1º Semestre: Calculadora Científica - Aplicação desenvolvida em TypeScript para realização de operações matemáticas.
 </a>
 </li>
@@ -180,7 +204,7 @@ Tenho interesse principalmente em engenharia e análise de dados, modelagem e ad
 
 <p align="justify" style="font-family:roboto;">
 <li>
-<a href="https://github.com/yzvictorr/Portfolio/blob/main/API_2.md">
+<a href="API_2.md">
 2º Semestre: Sistema de Avaliação PACER - Sistema para gerenciamento e realização de avaliações acadêmicas.
 </a>
 </li>
@@ -188,7 +212,7 @@ Tenho interesse principalmente em engenharia e análise de dados, modelagem e ad
 
 <p align="justify" style="font-family:roboto;">
 <li>
-<a href="https://github.com/yzvictorr/Portfolio/blob/main/API_3.md">
+<a href="API_3.md">
 3º Semestre: Altime / Altave - Sistema para controle de ponto e acompanhamento da jornada de trabalho.
 </a>
 </li>
@@ -196,7 +220,7 @@ Tenho interesse principalmente em engenharia e análise de dados, modelagem e ad
 
 <p align="justify" style="font-family:roboto;">
 <li>
-<a href="https://github.com/yzvictorr/Portfolio/blob/main/API_4.md">
+<a href="API_4.md">
 4º Semestre: Radarius / Prefeitura-SJC - Sistema de monitoramento e visualização de dados utilizando dashboards e mapas interativos.
 </a>
 </li>
@@ -204,7 +228,7 @@ Tenho interesse principalmente em engenharia e análise de dados, modelagem e ad
 
 <p align="justify" style="font-family:roboto;">
 <li>
-<a href="https://github.com/yzvictorr/Portfolio/blob/main/API_5.md">
+<a href="API_5.md">
 5º Semestre: Nexus / SIATT - Plataforma para análise de custos de materiais, horas trabalhadas e histórico operacional.
 </a>
 </li>
@@ -212,7 +236,9 @@ Tenho interesse principalmente em engenharia e análise de dados, modelagem e ad
 
 <p align="justify" style="font-family:roboto;">
 <li>
-6º Semestre: A definir.
+<a href="API_6.md">
+6º Semestre: AkaVision / AKAER - Classificador de documentos técnicos com busca e consulta às informações dos documentos.
+</a>
 </li>
 </p>
 
