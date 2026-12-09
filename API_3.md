@@ -107,9 +107,7 @@ Essa estrutura permite separar as responsabilidades da aplicação, facilitando 
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="90">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="90">
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="90">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nuxtjs/nuxtjs-original.svg" width="90">
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" width="90">
 
@@ -129,13 +127,9 @@ Utilizado no desenvolvimento do backend e das funcionalidades relacionadas à AP
 
 Utilizado como sistema gerenciador de banco de dados para armazenamento das informações da aplicação.
 
-### React
+### Nuxt (Vue.js)
 
 Utilizado na construção da interface frontend e na criação dos componentes de interação com o usuário.
-
-### Docker
-
-Utilizado para auxiliar na configuração e execução do ambiente da aplicação por meio de containers.
 
 ### Swagger
 
@@ -215,8 +209,7 @@ Além dos conhecimentos técnicos, o projeto contribuiu para minha evolução em
 | Spring Boot              | ★★★★☆ | Sei fazer com Ajuda     |
 | SQL                      | ★★★★★ | Sei fazer com Autonomia |
 | MySQL                    | ★★★★☆ | Sei fazer com Ajuda     |
-| React                    | ★★★☆☆ | Entendi                 |
-| Docker                   | ★★★☆☆ | Entendi                 |
+| Nuxt (Vue.js)            | ★★★☆☆ | Entendi                 |
 | Swagger                  | ★★★☆☆ | Entendi                 |
 | APIs REST                | ★★★★☆ | Sei fazer com Ajuda     |
 | Banco de Dados           | ★★★★★ | Sei fazer com Autonomia |
