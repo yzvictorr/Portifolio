@@ -53,7 +53,8 @@ Entre os principais objetivos da solução estão:
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" width="80">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="80">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nuxtjs/nuxtjs-original.svg" width="80">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="80">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="80">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="80">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="80">
@@ -64,10 +65,10 @@ Entre os principais objetivos da solução estão:
 
 * **Go:** desenvolvimento do backend e dos endpoints da aplicação.
 * **Chi:** organização das rotas e handlers da API.
-* **Vue.js:** desenvolvimento da interface frontend e dos dashboards.
+* **Nuxt (Vue.js):** desenvolvimento da interface frontend e dos dashboards.
 * **PostgreSQL:** armazenamento e gerenciamento dos dados.
 * **SQL:** consultas e manipulação das informações.
-* **ETL:** coleta, tratamento, validação e organização dos dados provenientes de diferentes fontes.
+* **Python (ETL):** coleta, tratamento, validação e organização dos dados provenientes de diferentes fontes.
 * **Data Warehouse:** estruturação dos dados para suportar consultas analíticas e dashboards.
 * **Chart.js:** criação de gráficos e visualizações.
 * **Docker:** configuração e execução dos componentes do ambiente.
@@ -161,7 +162,7 @@ Além disso, o projeto permitiu ampliar meus conhecimentos sobre o desenvolvimen
 | PostgreSQL                  | ★★★★☆ | Sei fazer com Ajuda     |
 | Go                          | ★★★☆☆ | Entendi                 |
 | APIs REST                   | ★★★★☆ | Sei fazer com Ajuda     |
-| Vue.js                      | ★★★★☆ | Sei fazer com Ajuda     |
+| Nuxt (Vue.js)               | ★★★★☆ | Sei fazer com Ajuda     |
 | ETL                         | ★★★☆☆ | Entendi                 |
 | Data Warehouse              | ★★★☆☆ | Entendi                 |
 | Chart.js                    | ★★★☆☆ | Entendi                 |
