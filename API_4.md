@@ -37,7 +37,7 @@ Essa funcionalidade possibilita visualizar regiões, áreas e zonas diretamente 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" width="80">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="80">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="80">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="80">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="80">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="80">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="80">
 
@@ -47,8 +47,9 @@ Essa funcionalidade possibilita visualizar regiões, áreas e zonas diretamente 
 
 * **Java + Spring Boot:** desenvolvimento do backend e das APIs REST.
 * **Vue.js:** desenvolvimento da interface frontend.
-* **PostgreSQL / SQL:** armazenamento e manipulação dos dados.
+* **Oracle / SQL:** armazenamento e manipulação dos dados.
 * **GeoJSON:** representação dos dados geográficos.
+* **Leaflet:** renderização do mapa interativo.
 * **Chart.js:** criação de gráficos e visualizações.
 * **Axios:** comunicação entre frontend e backend.
 * **Docker:** gerenciamento do ambiente de desenvolvimento.
