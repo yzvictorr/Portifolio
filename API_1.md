@@ -130,17 +130,13 @@ Metodologia utilizada para organização do desenvolvimento através de Sprints 
 
 ## 🎯 Contribuições Individuais
 
-Durante o desenvolvimento do projeto, participei das atividades de desenvolvimento junto à equipe.
+No projeto, atuei como **Desenvolvedor (Dev Team)**. Minhas principais contribuições foram:
 
-Entre as principais contribuições estão:
-
-* Desenvolvimento e organização de algoritmos;
-* Implementação de operações matemáticas;
-* Participação na evolução do projeto de VisualG para TypeScript;
-* Desenvolvimento e revisão de funcionalidades;
-* Realização de testes;
-* Participação na organização das tarefas;
-* Colaboração com os integrantes da equipe.
+* Desenvolvimento dos algoritmos das operações matemáticas;
+* Implementação das operações em TypeScript;
+* Participação na migração do código do VisualG para TypeScript;
+* Realização de testes das funcionalidades;
+* Participação na organização das tarefas das Sprints.
 
 ---
 
