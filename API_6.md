@@ -81,42 +81,13 @@ O projeto é organizado em repositórios separados de **Frontend** e **Backend**
 
 ## 🎯 Contribuições Individuais
 
-### 🖥️ Desenvolvimento do Frontend
+No projeto, atuei como **Desenvolvedor (Dev Team)**. Minhas principais contribuições foram:
 
-Uma das minhas principais contribuições no projeto foi no **desenvolvimento do frontend** em Vue.js.
-
-Participei da implementação de telas e funcionalidades relacionadas aos documentos técnicos, com destaque para as **ações de validação de documentos** e a **fila de validação**, que permitem acompanhar e tratar os documentos que precisam ser validados.
-
-Também trabalhei na integração do frontend com a API do backend, consumindo os endpoints responsáveis pelos dados apresentados nas telas.
-
----
-
-### 🧪 Testes de Integração
-
-Na parte de DevOps do projeto, fiquei responsável pelos **testes de integração**.
-
-Esses testes verificam se as diferentes partes da aplicação funcionam corretamente em conjunto, como a API, as regras de negócio e o banco de dados.
-
-Os testes são executados automaticamente no pipeline de **integração contínua (GitHub Actions)** a cada Pull Request, utilizando um banco **PostgreSQL**, o que ajuda a identificar problemas antes que as alterações sejam integradas à branch principal.
-
----
-
-### 🔄 Fluxo de Desenvolvimento
-
-Durante o projeto, segui o fluxo de trabalho definido pela equipe:
-
-* Criação de uma branch para cada tarefa a partir da branch `develop`, usando o código da task do Jira;
-* Commits padronizados no formato `<tipo>: AKA-<número> <descrição>`;
-* Abertura de Pull Requests com revisão e aprovação de outro integrante;
-* Integração das alterações somente após a aprovação do pipeline de CI.
-
----
-
-### 👥 Trabalho em Equipe
-
-Participei do desenvolvimento colaborativo com os demais integrantes do Dev Team.
-
-O projeto utiliza uma organização baseada em **Product Backlog, User Stories e Sprints**, com as tarefas registradas e acompanhadas no **Jira**.
+* **Formulário de upload** de documentos com **classificação sugerida**, ligado ao backend com autenticação;
+* Tela **Meus documentos**, com o **status de processamento** de cada envio e modo de edição para reenviar documentos devolvidos;
+* Tela **Meus dados** e **limite diário de exportação** de dados pessoais (LGPD);
+* Seletor de idioma no assistente de IA;
+* **Testes de integração** executados no pipeline de integração contínua (GitHub Actions) e checklist de testes no template de Pull Request.
 
 ---
 
