@@ -80,62 +80,12 @@ O repositório é organizado em módulos de **Backend, ETL e Frontend**, além d
 
 ## 🎯 Contribuições Individuais
 
-### 🗄️ Modelagem de Dados
+No projeto, atuei como **Desenvolvedor (Dev Team)**. Minhas principais contribuições foram:
 
-Uma das minhas principais contribuições no projeto foi relacionada à **modelagem de dados**.
-
-Participei da organização das estruturas utilizadas para representar as informações necessárias à plataforma analítica, considerando dados relacionados a projetos, tarefas, materiais, fornecedores, responsáveis, solicitações e execução.
-
-A modelagem foi importante para estruturar os dados de forma adequada para consultas e análises realizadas pelo sistema.
-
----
-
-### 🔌 Desenvolvimento do Backend
-
-Também participei do desenvolvimento de funcionalidades do **backend**, contribuindo para a implementação de endpoints utilizados para disponibilizar os dados ao frontend.
-
-Essa atividade envolveu a criação e integração de rotas responsáveis por consultar informações armazenadas no banco de dados e disponibilizá-las para as funcionalidades analíticas da aplicação.
-
-O projeto possui endpoints relacionados a diferentes dimensões e fatos utilizados pela plataforma.
-
----
-
-### 🔎 Barra de Pesquisa
-
-Uma das funcionalidades de frontend em que contribuí foi a **barra de pesquisa rápida**.
-
-Essa funcionalidade está relacionada ao requisito de permitir que o usuário encontre rapidamente informações sobre **projetos, materiais e fornecedores**.
-
-A implementação busca melhorar a usabilidade da plataforma, reduzindo o tempo necessário para localizar informações específicas.
-
----
-
-### 📊 Análise e Visualização de Dados
-
-Também participei do desenvolvimento de funcionalidades relacionadas à apresentação dos dados.
-
-O projeto possui requisitos para criação de dashboards e visualizações envolvendo:
-
-* Custos dos projetos;
-* Risco de atraso;
-* Relação entre custo e execução;
-* Investimentos por programa;
-* Consumo de materiais por projeto;
-* Tempo gasto por tarefa e projeto;
-* Filtros analíticos;
-* Pesquisa rápida.
-
-Essas funcionalidades têm como objetivo transformar os dados consolidados em informações que possam ser utilizadas na análise dos projetos.
-
----
-
-### 👥 Trabalho em Equipe
-
-Durante o projeto, participei do desenvolvimento colaborativo com os demais integrantes do Dev Team.
-
-O projeto utiliza uma organização baseada em **Product Backlog, User Stories, Sprints, Definition of Ready (DoR) e Definition of Done (DoD)**.
-
-O repositório apresenta três Sprints planejadas, com atividades distribuídas entre os pacotes de requisitos do sistema.
+* **Modelagem de dados** da plataforma analítica;
+* **Endpoint em Go** que retorna o tempo gasto por tarefa;
+* **Campo de busca** nas telas de materiais, investimentos e horas trabalhadas, com teste automatizado;
+* Participação nos dashboards e nas visualizações de dados.
 
 ---
 
