@@ -161,21 +161,13 @@ As tecnologias utilizadas estão descritas na documentação oficial do projeto.
 
 ## 🎯 Contribuições Individuais
 
-No projeto, participei como **Desenvolvedor (Dev)** da equipe Alpha Code.
+No projeto, atuei como **Desenvolvedor (Dev Team)**. Minhas principais contribuições foram:
 
-Minha participação esteve relacionada ao desenvolvimento da aplicação e às atividades realizadas durante as Sprints.
-
-Entre as principais contribuições estão:
-
-* Participação no desenvolvimento do sistema;
-* Implementação e manutenção de funcionalidades;
-* Participação na integração da aplicação com o banco de dados;
-* Desenvolvimento utilizando Java;
-* Utilização de SQL para manipulação das informações;
-* Participação na realização de testes;
-* Revisão dos códigos;
-* Participação nas atividades das Sprints;
-* Colaboração com os demais desenvolvedores da equipe.
+* Protótipo das telas no **Figma**;
+* Desenvolvimento, no **JavaFX Scene Builder**, das telas **Home do Aluno** e **Redefinir Senha** (arquivos FXML);
+* Implementação dos controllers dessas telas em **Java**;
+* Participação na integração com o banco **PostgreSQL**;
+* Participação nos testes e na revisão de código durante as Sprints.
 
 ---
 
