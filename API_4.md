@@ -59,43 +59,12 @@ Essa funcionalidade possibilita visualizar regiões, áreas e zonas diretamente 
 
 ## 🎯 Contribuições Individuais
 
-### 🗺️ Desenvolvimento da Tela de Mapa
+No projeto, atuei como **Desenvolvedor (Dev Team)**. Minhas principais contribuições foram:
 
-Minha principal contribuição no projeto foi o desenvolvimento da **tela de mapa no frontend**.
-
-A funcionalidade foi desenvolvida para permitir a visualização geográfica das informações presentes no sistema.
-
-O mapa possibilita visualizar regiões e zonas utilizando dados estruturados em GeoJSON.
-
----
-
-### 🌎 Manipulação de Dados Geoespaciais
-
-Trabalhei com arquivos **GeoJSON**, realizando sua integração com o frontend para que as informações geográficas fossem apresentadas de maneira dinâmica.
-
-A utilização desse formato possibilitou representar contornos e regiões diretamente na aplicação.
-
----
-
-### 🔌 Integração com o Backend
-
-Também participei da integração entre o frontend e o backend.
-
-A aplicação realiza requisições à API para obter as informações necessárias para atualização dos dados apresentados na interface.
-
----
-
-### 📊 Visualização de Dados
-
-Participei do desenvolvimento das interfaces utilizadas para apresentar as informações de maneira visual.
-
-O objetivo foi facilitar a interpretação dos dados por meio de mapas, gráficos e componentes interativos.
-
----
-
-### 👥 Trabalho em Equipe
-
-Durante o projeto, participei ativamente do desenvolvimento em equipe, contribuindo para a organização das tarefas, discussão das funcionalidades e resolução dos problemas encontrados durante a implementação.
+* **Demarcação das áreas do mapa:** contorno de São José dos Campos e das zonas a partir de arquivos **GeoJSON**, com rota mock e serviço do mapa ligado à API;
+* **Filtro do mapa**;
+* **Tela para o gestor associar zonas às pessoas**;
+* Apoio às telas de gráficos e visualização de dados.
 
 ---
 
