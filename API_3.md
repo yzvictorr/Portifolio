@@ -147,43 +147,12 @@ Utilizado para organização do desenvolvimento através de Sprints, divisão de
 
 ## 🎯 Contribuições Individuais
 
-Durante o desenvolvimento do projeto, participei da equipe como **Desenvolvedor (DEV)**.
+No projeto, atuei como **Desenvolvedor (Dev Team)**. Minhas principais contribuições foram:
 
-Minha participação envolveu atividades relacionadas ao desenvolvimento da aplicação, integração dos componentes e resolução de problemas encontrados durante a implementação.
-
-### 💻 Desenvolvimento
-
-Participei do desenvolvimento das funcionalidades necessárias para o funcionamento do sistema.
-
-Entre as atividades realizadas estão:
-
-* Desenvolvimento de funcionalidades da aplicação;
-* Implementação e manutenção de códigos;
-* Participação na integração entre frontend, backend e banco de dados;
-* Correção de problemas encontrados durante o desenvolvimento;
-* Participação nos testes da aplicação.
-
-### 🗄️ Banco de Dados
-
-Também participei das atividades relacionadas ao banco de dados da aplicação.
-
-Essas atividades envolveram a utilização de **SQL e MySQL** para armazenamento e manipulação das informações utilizadas pelo sistema.
-
-### 🔌 Integração com a API
-
-Participei da integração entre as funcionalidades da aplicação e os serviços disponibilizados pelo backend.
-
-Essa integração permitiu que as informações fossem enviadas, consultadas e atualizadas entre a interface e o banco de dados.
-
-### 🧪 Testes e Correções
-
-Participei da identificação de problemas e realização de testes durante o desenvolvimento.
-
-Os testes foram importantes para verificar o funcionamento das funcionalidades e identificar pontos que precisavam ser corrigidos ou aprimorados.
-
-### 👥 Trabalho em Equipe
-
-Participei das atividades realizadas durante as Sprints, mantendo comunicação com os demais integrantes e colaborando na resolução dos problemas encontrados.
+* Protótipo das telas no **Figma**;
+* Desenvolvimento da tela de **Registro de Ponto**, onde são lançadas a entrada e a saída dos profissionais;
+* Participação na integração entre frontend (Nuxt), backend (Spring Boot) e banco de dados (MySQL);
+* Participação nos testes e nas correções da aplicação.
 
 ---
 
